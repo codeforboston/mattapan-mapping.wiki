@@ -1,0 +1,35 @@
+Meeting Notes 2021-May-18
+
+
+1. Review roles
+* James will be working with the team on an ongoing basis throughout the week. 
+* Entire powerful pathways team should be cc'd on items/questions and whoever is the best person will respond. If there are questions to sort out, they'll communicate internally.
+
+2. Update Near Term goals/issues
+* Sasaki has already given a grant of money in response to an earlier demo.
+* On June 18, 2021 the Powerful Pathways team should produce a demo that can show our progress. 
+* We've agreed to focus on the following items in order of priority:
+
+| Feature | Feature Lead | Team | Notes |
+| -------- | -------- | -------- | -------- |
+| Design | David | Allentza, Huong, Annie | Colors/Key/Legend |
+| Audio | Thad | Brad,Sasha,Shweta | (At least 2 items) |
+| Development Projects | Kayla | Sergey, Jeff | (Include link,blurb,facts,Image) |
+| Boundaries/Map | Barry (Jed Backup) | Tajasvi, Stephan | (neighborhoods, blurb) |
+
+3. Assign Roles (Done, see table above)
+4. New Business/Items (Issues being entered on github issues list)
+* James' code will be cloned to the code for boston repo.
+* All changes (including James' will be done there)
+* We'll work to setup a meeting this week with James to do a code walk through if possible and we'll announce to wider team to be present if possible.
+
+Future enhancements (post demo on June 18 may include):
+1. Video (At least Two of each type)
+1. Images (At least Two of each type)
+1. Planning/Development/Demographic Data.
+1. GeoTagged Data/Map Link Features.
+1. Ensure it is reactive. People can click/drop points/add content.
+
+
+
+
