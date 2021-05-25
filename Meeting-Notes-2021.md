@@ -1,3 +1,28 @@
+Meeting Notes 2021-May-25
+Progress:
+1. Code walkthrough last week with Stephen and James (recorded for others if they are interested)
+2. Barry/Jed reviewed and exported 8 additional boundaries for inclusion. Code nearly merged/done.
+3. Project board for the demo created. Feature leads, please add your tasks to this board. If you have permissions/other issues, slack me.
+4. Other updates from Feature teams/Infrastructure/DevOps?
+
+Housekeeping
+1. Zoe swapping feature groups
+2. Barry/Jeff potentially late/not coming
+3. Annie: CFB housekeeping?
+4. We need a person from Powerful Pathways who can provide blurbs for Boundaries (unless Barry can do this week?)
+5. We should have all of the assets we're planning on integrating by Wednesday this week. Let's set this as a cutoff. 
+6. Stephen: Do you have items that you need help with once people finish their feature work?
+7. Annie: I think we need a survey for our potential users. Do you need any help putting that together/scheduling?
+
+Feature Teams:
+Goal is to ensure that either tonight or sometime this week you have an example of what your bit looks like in the code.
+This will ensure we have time for the design team to review, provide updates/polish before demo.
+
+
+
+
+
+
 Meeting Notes 2021-May-18
 
 
