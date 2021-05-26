@@ -52,6 +52,26 @@ Mattapan Mapping App Capabilities (Very High Level):
 7. Budget:
     1. What’s the monthly/yearly amount that can be spent to maintain the app and its infrastructure?
 
+Ideas/Follow ups:
+1. James will work this week with various teams/monitor the updates and help us develop the features to add these assets into the application.
+2. David is working on some style.css file versions that we can review/update as a starting point for the design.
+3. Stephen is working to evaluate options/tools for hosting and a platform for the remainder of the project. All developers should complete the survey by next Monday 5/25/2021 at the very latest.
+4. By request, I enabled GitHub pages -- this gets us an automatic "deploy" for this static site at this address once we merge the code after a PR: https://codeforboston.github.io/mattapan-mapping/
+5. Thad suggested that we might use netlify as a tool to auto deploy based on a certain branch. This has worked for static assets like code for boston website. Might be a good bridge solution. I started to set this up....and it is running for main branch. It seems like there's a way to do this for other branches too but I need to investigate further.
+
+Overall, we're aiming for the following:
+5/28: Get all assets we want to include in the demo either linked to and/or added to the repo by end of this week
+5/28: David to provide a couple of sample styles we could use and/or start from as a base.
+5/31: Technology Survey done by next Monday. Then brainstorm/make a follow up plan to decide our planned tech stack (Stephen to drive)
+6/1: Have at least a simple example of each type of update we want to do:
+- A single complete audio item (or more)
+- Single complete development item (or more)
+- Single complete boundary + blurb (or more)
+This gives our design team a full suite of possible elements that need to be styled.
+
+6/18 For following weeks, add more assets in and finalize color choice/design in parallel. 
+6/15 Final week, any remaining integration/finalize assets.
+
 
 
 
