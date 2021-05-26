@@ -18,7 +18,39 @@ Feature Teams:
 Goal is to ensure that either tonight or sometime this week you have an example of what your bit looks like in the code.
 This will ensure we have time for the design team to review, provide updates/polish before demo.
 
+Mattapan Mapping App Capabilities (Very High Level):
 
+1.  Hosting:  A Dynamic API Driven Web App (HTML/CSS/JS)
+2.  Authentication: 
+    1. Roles:
+        1. Viewers
+        2. Submitters
+        3. Reviewers
+        4. Admins
+3. Admin Panel;
+    1. Review Submissions
+    2. Update features
+        1. Uploading media
+        2. Revising statistical data
+        3. Content management/Language Updates
+    3. Manage user (allow/revoke) access
+4. Types of Data
+    1. Land use data
+    2. Demographics data
+    3. Geospatial data
+    4. Statistical data
+    5. Audio
+    6. Video
+5. Search/Indexing
+    1. Text
+    2. Audio
+    3. Video
+6. Testing:
+    1. What devices will the app need to support:
+        1. Desktops
+        2. Mobile Phones/Tablets
+7. Budget:
+    1. What’s the monthly/yearly amount that can be spent to maintain the app and its infrastructure?
 
 
 
