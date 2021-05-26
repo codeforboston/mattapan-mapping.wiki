@@ -72,7 +72,7 @@ Meeting Notes 2021-May-18
 | Design | David | Allentza, Huong, Annie | Colors/Key/Legend |
 | Audio | Thad | Brad,Sasha,Shweta | (At least 2 items) |
 | Development Projects | Kayla | Sergey, Jeff | (Include link,blurb,facts,Image) |
-| Boundaries/Map | Barry (Jed Backup) | Tajasvi, Stephan | (neighborhoods, blurb) |
+| Boundaries/Map | Barry (Jed Backup) | Tajasvi, Stephan, Shay | (neighborhoods, blurb) |
 
 3. Assign Roles (Done, see table above)
 4. New Business/Items (Issues being entered on github issues list)
