@@ -1,3 +1,14 @@
+Meeting Notes 2021-June-01
+Progress:
+1. Reviewed and organized all issues into two projects, either Demo project or Planning Project.
+2. Annie ran small session to gather information and a plan for user surveys after demo.
+3. Barry faciliated! Thanks Barry!
+4. Stephen ran small session to decide on key technologies for post demo which are now finalized: React, Leaflet. 
+
+Jed pitched, but no new joiners.
+
+---
+
 Meeting Notes 2021-May-25
 Progress:
 1. Code walkthrough last week with Stephen and James (recorded for others if they are interested)
