@@ -4,6 +4,9 @@ Agreement was to focus on:
 2. Incorporating Development Information
 3. Wrapping up work on the Oral Histories (since it was in flight)
 
+Some work that is in flight has been checked in and added as branches. Some folks will submit WIP PRs this week as we make progress.
+---
+
 Meeting Notes 2021-June-01
 Progress:
 1. Reviewed and organized all issues into two projects, either Demo project or Planning Project.
