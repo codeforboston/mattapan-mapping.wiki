@@ -5,6 +5,7 @@ Agreement was to focus on:
 3. Wrapping up work on the Oral Histories (since it was in flight)
 
 Some work that is in flight has been checked in and added as branches. Some folks will submit WIP PRs this week as we make progress.
+
 ---
 
 Meeting Notes 2021-June-01
