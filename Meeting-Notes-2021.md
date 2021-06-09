@@ -1,3 +1,9 @@
+Meeting Notes 2021-June-08
+Agreement was to focus on:
+1. Design (incorporating the agreed-upon) color palette. 
+2. Incorporating Development Information
+3. Wrapping up work on the Oral Histories (since it was in flight)
+
 Meeting Notes 2021-June-01
 Progress:
 1. Reviewed and organized all issues into two projects, either Demo project or Planning Project.
