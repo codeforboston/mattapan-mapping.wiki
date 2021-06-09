@@ -1,4 +1,8 @@
 Meeting Notes 2021-June-08
+
+Updated Presentation is 6/25. (do the recording the night of 6/22)
+Goal is to do a video demo. 
+
 Agreement was to focus on:
 1. Design (incorporating the agreed-upon) color palette. 
 2. Incorporating Development Information
