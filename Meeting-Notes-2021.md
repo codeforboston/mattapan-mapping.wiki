@@ -1,3 +1,18 @@
+Meeting Notes 2021-June-15
+Review a number of Stephen's Comments and came up with plans to make incremental improvements. 
+Thanks Stephen/Shay/Brad for doing work off-cycle to keep the project moving forward.
+Mob Programmed together to update demo with the following changes:
+1. Cleanup of items in the key
+2. Addition of icons in the key
+3. Consolidation of colors for boundaries/Corridors, but should be reverted because after discussion, we decided that the different colors are more demonstrative of Mattapan Boundaries over Time.
+
+Design team worked to provide visuals for colors and icons.
+
+Captured final items into issues for the coming week. Big item is to wrap up the work on the modal popup. 
+Demo etc next week.
+
+---
+
 Meeting Notes 2021-June-08
 
 Updated Presentation is 6/25. (do the recording the night of 6/22)
