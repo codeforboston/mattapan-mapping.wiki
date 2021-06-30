@@ -1,4 +1,46 @@
-Meeting Notes 2021-June-15
+Meeting notes from 2021-June-29
+Demo recording didn't happen. not enough time.
+Live demo happened on Friday June 25. 
+Generally the demo was positive. No specific feedback.
+
+**July Schedule**
+<pre>
+Pause: July 6 (holiday week)
+Workshop 1: July 13 Gentrification and Displacement and shared language.
+Workshop 2: July 20 Mattapan History.
+User Engagement: July 27.
+</pre>
+
+When do we want to schedule a user testing session?
+- Start soon - July 27. 
+- What specific audiences did we have
+- What kinds of features did those users need (leverage a diagram, modeled after the slack diagram)
+- See: Mapping Tool Stakeholder - User Mapping diagram.
+-- Determine who are the inner/outer stakeholders
+-- What are the ideas for learning for each stakeholder
+-- What are the features that would enable those opportunities
+-- Which types of people might not be stakeholders?
+
+Update the Client Side Application in the meantime
+- Use React, start from the standard branch.
+- Start to build components as react items.
+- Recreate the existing functionality.
+- Shay will work on developing a poc with some functionality with mapbox.
+- Jed will take a pass at developing initial tests with jest that can be enhanced later as the app is built further.
+- Other contributors encouraged to take and make a react branch and contribute updates toward the goal of migration and we'll merge the code together later.
+
+Regarding Platform: 
+- What would be the next step? 
+- Google or Amazon web services. AWS is the most comprehensive. 
+- Looking to get an answer by the 13th once Powerful Pathways has their meeting
+
+
+***
+
+
+
+
+**Meeting Notes 2021-June-15**
 Review a number of Stephen's Comments and came up with plans to make incremental improvements. 
 Thanks Stephen/Shay/Brad for doing work off-cycle to keep the project moving forward.
 Mob Programmed together to update demo with the following changes:
@@ -12,6 +54,8 @@ Captured final items into issues for the coming week. Big item is to wrap up the
 Demo etc next week.
 
 ---
+***
+
 
 Meeting Notes 2021-June-08
 
