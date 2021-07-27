@@ -5,7 +5,7 @@ Rescheduling for 8/24 at 6PM
 Shay asked about how tied we are to the existing demo - has some ideas on how to improve layout.
 Allentza - not tied to layout. Goal of user testing is to evaluate usability, color scheme, content
 - would love to hear from group if there are new ideas based on the presentations the last 2 meetings
-Shay - thinking about different types of users, how tool could better work for them
+- Shay - thinking about different types of users, how tool could better work for them
 Some other ideas from last meeting - eviction data
 
 Allentza can post slides from last meeting to Slack
