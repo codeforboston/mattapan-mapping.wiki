@@ -21,6 +21,27 @@ https://blog.mastermaps.com/2015/11/mapping-grid-based-statistics-with.html
 2020 Census data, visualizing change in household income, race/ethnicity, HH size
 - some data mapped by Kayla back in December
 
+Ungentry tool - consider incorporating some element of this, maybe on a subpage
+- Thad was involved earlier in project, can answer questions about how data was processed
+
+Need master list of all datasets that have been compiled - aim to have this by next meeting
+
+Job hopper - info on different jobs, look at how changes in Mattapan relate to economic opportunity
+
+Shay - explore some of these options, including animations - mapbox, leaflet, D3
+- simple proof of concepts through August
+- combination of data and visualization tools
+
+To-do list for Monday, August 16th (before next meeting on 17th)
+- Allentza - finalize Drive location for all data
+- Jed/Thad - first draft of questions for user testing
+- Shay/Tejasvi - design enhancements, collect examples (map style - heat map, walking path)
+https://docs.mapbox.com/mapbox-gl-js/example/heatmap-layer/
+- Jed - can look at D3
+- Barry - pull some other data, including evictions
+
+Brad's code on Mapbox/React - made good progress
+
 ## Meeting notes from 2021-June-29
 Demo recording didn't happen. not enough time.
 Live demo happened on Friday June 25. 
