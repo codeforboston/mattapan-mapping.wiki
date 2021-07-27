@@ -5,7 +5,7 @@ Rescheduling for 8/24 at 6PM
 Shay asked about how tied we are to the existing demo - has some ideas on how to improve layout.
 Allentza - not tied to layout. Goal of user testing is to evaluate usability, color scheme, content
 
-Meeting notes from 2021-June-29
+## Meeting notes from 2021-June-29
 Demo recording didn't happen. not enough time.
 Live demo happened on Friday June 25. 
 Generally the demo was positive. No specific feedback.
