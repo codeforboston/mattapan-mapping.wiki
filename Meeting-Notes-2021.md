@@ -4,6 +4,22 @@ Rescheduling for 8/24 at 6PM
 
 Shay asked about how tied we are to the existing demo - has some ideas on how to improve layout.
 Allentza - not tied to layout. Goal of user testing is to evaluate usability, color scheme, content
+- would love to hear from group if there are new ideas based on the presentations the last 2 meetings
+Shay - thinking about different types of users, how tool could better work for them
+Some other ideas from last meeting - eviction data
+
+Allentza can post slides from last meeting to Slack
+
+Shay - ex. map that iterates over time using 911 calls - heat map: https://www.storybench.org/build-animated-heatmap-cartodb/
+- goal is being able to tell a story, explore animating
+- map tour examples:
+https://storymaps.arcgis.com/stories/a3cd5daf33fa44a799870addf979ff62
+https://storymap.knightlab.com/examples/aryas-journey/
+3D visualization:
+https://blog.mastermaps.com/2015/11/mapping-grid-based-statistics-with.html
+
+2020 Census data, visualizing change in household income, race/ethnicity, HH size
+- some data mapped by Kayla back in December
 
 ## Meeting notes from 2021-June-29
 Demo recording didn't happen. not enough time.
