@@ -1,3 +1,32 @@
+## Meeting notes from 2021-Aug-31
+Reviewed the user testing notes.
+Reviewed Miro Board: https://miro.com/welcomeonboard/aG41ZGIxZEg0R1duc01SRXZYcExPa3RnN2pQZXJnM0FyMFRSejVHR0NUNGI5amhHRlhQUU1xWUJtUk5sMW45MHwzMDc0NDU3MzYzMjYwNTgwNzMz
+
+Built spreadsheet with details: https://docs.google.com/spreadsheets/d/1W7LIaoksDXnP8ujWztjtRjaDaeJpirXzWFri61g4S8c/edit#gid=0
+
+Plan is to have several teams (e.g. one for qualitative data, one for quantitative data)
+General concept is to, next week, to consider the top 3 (or so) data sources and see what we have for information and work through a plan similar to the following:
+
+In general, we'll try and follow a process for each data source in order of priority (vacant land, housing, public spaces etc) for example: 
+1. Source the data
+2. Generate a test sample of data for validation
+3. Validate the data
+4. Add the data to the standard repository (tbd)
+5. Evaluate and Update APIs to serve the data (as needed)
+6. Design the visualization
+7. Create a proof of concept with the data 
+8. Demo/Iterate the proof of concept
+9. Integrate the proof of concept (launch the page in the tool)
+
+
+## Meeting notes from 2021-Aug-24
+User Testing with several community members. 
+Collected interviews via zoom where members used the tool and answered questions posed by the team to give feedback.
+
+## Meeting Notes from 2021-Aug-17
+Reviewed the plans to do user testing on Aug 24. 
+
+
 ## Meeting notes from 2021-July-27
 Couldn't do user testing tonight - not enough signups
 Rescheduling for 8/24 at 6PM
